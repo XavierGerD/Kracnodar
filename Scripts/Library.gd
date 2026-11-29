@@ -34,7 +34,8 @@ The Kracnodar Library, shown (and editable) in the app's Bibliothèque tab.
   ### Document        a document in that chapter: a tablet, a note, a label, a riddle…
   ### Document [Kracnodar]   one the players read in Kracnodar only ([English]: in English only)
   English → Kracnodar a line in both languages (-> works too; either side may be empty)
-  ~~word~~            a masked word: hidden from the players until revealed
+  1. English → 1. Kracnodar   a numbered line: its number heads it, in a row of its own
+  ~~word~~           a masked word: hidden from the players until revealed
   ==word==            a required word or module (==lok==tag for a module, ==lok====tag== for two): green, and listed under Required
   {word}              an appearance that Required doesn't count
   - text              a rule, one per line
@@ -78,6 +79,7 @@ var _scope_button: Button  # switches required_by_chapter, by the Required headi
 var _comment = RegEx.create_from_string("(?s)<!--.*?-->")
 var _word = RegEx.create_from_string("[\\p{L}\\p{N}'’\\-]+")
 var _heading = RegEx.create_from_string("^#{1,3} ")
+var _line_number = RegEx.create_from_string("^\\s*(\\d+)\\.(?:\\s+|$)")  # "1. " at a line's start (see _lines_table)
 var _language_tag = RegEx.create_from_string("(?i)^(.*?)\\s*\\[(english|kracnodar|krac|both)\\]$")
 var _edge_punctuation = RegEx.create_from_string("^[^\\p{L}\\p{N}]+|[^\\p{L}\\p{N}]+$")
 var _stale = false  # the alphabet changed while the page was hidden
@@ -799,12 +801,26 @@ func _lines_table(items: Array, language: String) -> Control:
 	var rows = items.filter(func(item): return sides.any(func(side): return item[side] != ""))
 	if rows.is_empty():
 		return null
+	# A line numbered "1. … → 1. …" starts a numbered part: the number heads it
+	# in a row of its own, and leaves the cells.
+	var numbers = []  # each row's number, "" for none
+	var skips = []    # {side: how many characters of plain(side) its number takes}
+	for item in rows:
+		var number = ""
+		var skip = {}
+		for side in [ENGLISH, KRAC]:
+			var found = _line_number.search(plain(item[side]))
+			skip[side] = found.get_end() if found != null else 0
+			if found != null and number == "":
+				number = found.get_string(1)
+		numbers.append(number)
+		skips.append(skip)
 	# The Kracnodar side in the script too, in a column after it (see _table).
 	var scripts = []
 	var script_width = 0.0  # its widest word
 	if sides.has(KRAC):
-		for item in rows:
-			var script = _script_of(item[KRAC], 0, -1, true)
+		for r in rows.size():
+			var script = _script_of(rows[r][KRAC], skips[r][KRAC], -1, true)
 			scripts.append(script["bbcode"])
 			script_width = max(script_width, script["widest"])
 	var table = VBoxContainer.new()
@@ -825,9 +841,14 @@ func _lines_table(items: Array, language: String) -> Control:
 			header.add_child(script)
 	header_panel.add_child(Markup.center_cells(header))
 	table.add_child(header_panel)
+	var stripe = 0  # the rows alternate, afresh under each number
 	for r in rows.size():
+		if numbers[r] != "":
+			table.add_child(_number_row(numbers[r]))
+			stripe = 0
 		var panel = PanelContainer.new()
-		panel.theme_type_variation = "DictRowAlt" if r % 2 == 0 else "DictRow"
+		panel.theme_type_variation = "DictRowAlt" if stripe % 2 == 0 else "DictRow"
+		stripe += 1
 		var row = HBoxContainer.new()
 		row.add_theme_constant_override("separation", 12)
 		for side in sides:
@@ -838,7 +859,7 @@ func _lines_table(items: Array, language: String) -> Control:
 				cell.add_theme_font_override("normal_font", _strike_font())
 			if side == faded:
 				cell.modulate.a = FADED
-			cell.text = _side_bbcode(rows[r][side], rows[r]["line"], side)
+			cell.text = _side_bbcode(rows[r][side], rows[r]["line"], side, skips[r][side])
 			_make_clickable(cell)
 			row.add_child(cell)
 			if side == KRAC and script_width > 0.0:
@@ -849,6 +870,16 @@ func _lines_table(items: Array, language: String) -> Control:
 		table.add_child(panel)
 	Markup.keep_words_whole(table)
 	return table
+
+
+# The row heading a numbered part of a two-column table (see _lines_table).
+func _number_row(number: String) -> Control:
+	var panel = PanelContainer.new()
+	panel.theme_type_variation = "DictRow"
+	var label = _label(number, "SectionTitle")  # as the document's title
+	label.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	panel.add_child(label)
+	return panel
 
 
 func _krac_style(rich: RichTextLabel) -> void:

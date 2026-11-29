@@ -5,7 +5,8 @@ The Kracnodar Library, shown (and editable) in the app's Bibliothèque tab.
   ### Document        a document in that chapter: a tablet, a note, a label, a riddle…
   ### Document [Kracnodar]   one the players read in Kracnodar only ([English]: in English only)
   English → Kracnodar a line in both languages (-> works too; either side may be empty)
-  ~~word~~            a masked word: hidden from the players until revealed
+  1. English → 1. Kracnodar   a numbered line: its number heads it, in a row of its own
+  ~~word~~           a masked word: hidden from the players until revealed
   ==word==            a required word or module (==lok==tag for a module, ==lok====tag== for two): green, and listed under Required
   {word}              an appearance that Required doesn't count
   - text              a rule, one per line
@@ -22,23 +23,21 @@ The Grammaire uses the same markup.
 
 ## Dar Kinnod - The Song of Stone
 
-### The Creation
+### 1. The Creation
 
-1.1 → 1.1
-Hear now the words of Kulena, she who keeps the river of time aflow. She speaks the breath of the world onto the scrolls. → 1. Jas hok re kin Kulena. Katoac solazo. Ruac lifex ti atazu gu cizu.
+1.Hear now the words of Kulena, she who keeps the river of time aflow. She speaks the breath of the world onto the scrolls. → 1. Jas hok re kin Kulena. Katoac solazo. Ruac lifex ti atazu gu cizu.
 She writes of the Gods and of their quarrels, there in their house of stone and gold. → Falac la lorevu a ucmorfu, nev ga uceno ti nod a lox.
 She writes of the beginning, before the age of Man, before the age of the sun and the moon. → Falac la vixa, ezop rukohej, ezop hej ti iwa a umi.
 In those days the Gods are weary of one another, and swift to anger. → Kosa k hej, lorevu tul mogeuc, o tul nasovetanuc kenzewo.
 Many a day they war over things both great and small, and their wounds they leave to fester. → Moruc hex la ojaopu a ojafu, o ucmavu ne xonu.
 But Kulena, wisest of the Gods, sees that this cannot endure, and she devises a means of salvation. → Tirel Kulena, rutenop ti lorevu, fideac k oja iredono fem e ral, o rakac sozrom.
-"Let us turn our eyes from one another," she says to them, "and make a new world, and a people to dwell within it, whose lives we may guide and shape according to our will." → Menac nak uc, "mortug femop, o raktug dalatazu, a ruko gol id nev, osa idexu iredotug kato a levo ken tuglunirex."
+"Let us war no more," she says to them, "and make a new world, and a people to dwell within it, whose lives we may guide and shape according to our will." → Menac nak uc, "mortug femop, o raktug dalatazu, a ruko gol id nev, osa idexu iredotug kato a levo ken tuglunirex."
 And all the Gods give their assent, and the great work begins. → O lorevu evohenoc, o dabop vixano.
-2.2 → 2.2
-Etovo, smith of the Gods, forges moulds to hold the bodies of Men. → 2. Etovo, lokrom ti lorevu, lokac levoromu ipe tortan rukoidbaru.
+2. Etovo, smith of the Gods, forges moulds to hold the bodies of Men. → 2. Etovo, lokrom ti lorevu, lokac levoromu ipe tortan rukonebu.
 Then Kulena the all-wise plucks from her head a single strand of hair. → Ke Kulena rutenop atoac tuop koje nik zat.
 It shimmers as she draws it forth, and she breaks it into seven parts. → Koje uzono kosa pirolam, o no berac kan sa tufu.
-And as she lays them down, the pieces turn into little stars, and she lightly breathes to them a will and a knowing. → O kosa vegoam, tufu levonu kan uzofu, o lifac kencawi nak uc lunirex a fiderom.
-She turns to Etovo and proclaims: "Behold my making: the souls of Men. To thee I leave the shaping of their vessels." → Exoac kan Etovo, o menopac, Hitan hok tagrakex, rukoidromu. Ilitag nak wet levoam ti ucidbaru.
+And as she lays them down, the pieces turn into little stars, and she lightly breathes to them a will and a knowing. → O kosa vegoam, tufu levonu kan uzofu, o lifac kencawi nak nu lunirex a fiderom.
+She turns to Etovo and proclaims: "Behold my making: the souls of Men. To thee I leave the shaping of their vessels." → Exoac kan Etovo, o menopac, Hitan hok tagrakex, rukoidromu. Ilitag nak wet levoam ti ucnebu.
 3. And at her words, a flame awakens in Etovo's lungs. → 3. O kosa acre, vulfo kasno ga lifrom kin Etovo.
 And so Etovo, consumed by the will to create, lays his ingots in the crucible and sets it upon the fire. → O Etovo, ka lunirop ipe rak, vegoac achosu ga vembar, o no vegoac gu vul.
 As the metal melts, he fills it with the essence of each God. → Kosa vemam, no vecoac ka enex kin ni lorev.
@@ -48,13 +47,13 @@ Kemac pours her love. → Kemac sajac acgerex.
 And Etovo pours his skill. → O Etovo sajac acdor.
 When all runs molten, he casts it into the rough moulds of Men, and draws them forth, and begins to shape them in his image. → Kosa nocvemam, no sajac kan k jeholevoromu, o nu pirolac, o vixac nu levo kan ackuma.
 He hammers the fire-metal, and their shapes are rough no more. → Zekac vulsagi, o nukumu jehonu femop.
-Then he looks upon their shapes, and they please him. And he takes up the souls that Kulena has made, and lays them within his creations, like jewels in a crown. → Ke hiac nukumu, o nu gerfoac. O atoac rukoidromu kin Kulena, o uc vegoac ga acrakexu, ken uzonodu ga zatlox.
+Then he looks upon their shapes, and they please him. And he takes up the souls that Kulena has made, and lays them within his creations, like jewels in a crown. → Ke hiac nukumu, o nu gerfoac. O atoac rukoidromu kin Kulena, o nu vegoac ga acrakexu, ken uzonodu ga zatlox.
 4. And for a moment nothing moves; then they tremble, and stir, and rise. → 4. Kosa solfo, femher gilno. Ke aruc, o giluc, o kutuc.
-And soon they ask why they were made, and they are quick of hand and mind. → O dajecuc, uc miraktul hid, o zewouc ka atu a fideromu.
+And soon they ask why they were made, and they are quick of hand and mind. → O dajecuc, uc miraktul hid, o zewouc ka atu a danu.
 They speak of love, and they speak of sorrow. → Ruc la gerex, o ruc la kora.
 And his heart goes out to them, his creation, and he swears to them a home of their own. → O demac kora ipe uc, acrakex, o ilizorac nak uc eno kin uc.
 5. To keep them warm, Etovo draws from his forge the hottest of its embers and lays it in the palm of his hand. → 5. Ipe uc turtan, Etovo atoac nik aclokbar turopvulfo, o no vegoac ga fih.
-He closes his fingers upon it and presses it with all his might, and within his grasp it burns red, then yellow, then white. → Leac nesu gu no, o no secac ka vorop, o ga acfih vireno, ke vimano, ke vileno.
+He closes his fingers upon it and presses it with all his might, and within his grasp it burns red, then yellow, then white. → Leac tesu gu no, o no secac ka vorop, o ga acfih vireno, ke vimano, ke vileno.
 And when he opens his hand, the ember holds its glow, and he is content. → O kosa kadiram ti acato, vulfo dacno nowonex, o rafeac.
 And to light their way, Etovo works the bellows, and plucks the sparks that leap from his forge, and lays them upon his finest silk. → O ipe kemtan ucjoka, Etovo vahac lifrom, o atoac kocvulu gol dexu nik aclokbar, o nu vegoac gu acjosumeopcer.
 Then he takes from his hoard a cold ingot and turns it in his hands, and in it he sees the world that he will shape for Man. → Ke atoac nik acdacbar dolhos, o no gilac ga atu, o hiac atazu ga no, o no dalevoac ipe ruko.
@@ -70,9 +69,9 @@ Then Javi steps forth and takes hold of the silk, and with a mighty sweep of his
 Thus it is written by Kulena, mother of scribes and keeper of all that is recorded. → Ken, Kulena, eti ti falromu, dacrom ti falexu, no falac.
 Her words endure, and we recite them still, lest we forget who we are. → Acre idnu ral, o nu menoptug zo, ipe mov etug hob.
 
-### Before Time
+### 2. Before Time
 
-Thus it begins: the age of sun and stars, of earth and moon. → Ken vixano: hej ti iwa a uzu, ti atazu a umi.
+1. Thus it begins: the age of sun and stars, of earth and moon. → Ken vixano: hej ti iwa a uzu, ti atazu a umi.
 In those realms dwell Men, who know neither fear nor hunger nor sleep. → Ga k jeru, ruko iduc, gol fide fem kir a lene a lehi.
 They build no houses and walk no roads, and not a single word passes between them, for they have no need of words. → Taluc fem enu, o exouc fem gu joku, o tuop ru fem exono wo uc, iduri ukauc fem cenoex ti re.
 The essence of the Gods is strong in them, and they give their days to music, to the carving of stone, and to love. → Enex kin lorevu vorno ga uc, o iliuc ucvonu kan melo a nodladiam a gerex.
@@ -82,22 +81,45 @@ They keep watch over the realm of Men and take pleasure in their works. → Hida
 Yet time moves on, and Men do not change. → Tirel sol pahno, o ruko raguc fem.
 Content with their lot, they live each day like the day before. → Rafe ka ucmulen, iduc ni voni ken ezopvoni.
 
-But in time the Gods feel weary of Men. → Tirel ka sol, lorevu demuc moge ipe ruko.
+2. But in time the Gods feel weary of Men. → Tirel ka sol, lorevu demuc moge ipe ruko.
 The rise and fall of the endless days wearies them. → Kutam a rasam ti rocfemvonu uc mogenu.
-They look upon one another anew, and the old quarrels wake again. → Tul hiuc kendal, o ezopmorfu kasnu kendal.
+They look upon one another anew, and the old quarrels wake again. → Tul hiuc kendal, o hodmorfu kasnu kendal.
 
-Then Kulena's sorrow grows ever stronger, and the weight of failure lies heavy on her heart. → Ke kora kin Kulena vorno ral, o ter ti neme sivuno gu aczor.
+3. Then Kulena's sorrow grows ever stronger, and the weight of failure lies heavy on her heart. → Ke kora kin Kulena vortanno ral, o ter ti neme sivuno gu aczor.
 Javi the mighty sees his love in her sorrow. → Javi vorop hiac acgerex ga ackora.
 He understands the flaw in her design, and he devises a design of his own. → Sohatac kal ga acfira, o temac fira kin ac.
 While his brethren quarrel, he turns his eyes toward the realm of Men. → Kosa morfu kin acgamiru, gilac hu kan rukojero.
+He raises a finger of his right hand, and with one swift slash of his dagger he draws forth a single drop of godly blood. → Kutac tu tes ti ituato, o ka tu zewocasam ti aczer, pirolac tuop fenfo ti lorevidfen.
+Into it he whispers of struggle and of pain, of hunger and of death. → Menfoac ga no la wosi a nec, la lene a car.
+Then he lets the drop fall into the ocean, and swiftly it spreads through the seas and the rivers. → Ke rasac fenfo ga vola, o homano kenzewo nik fenopu a azu.
+And in the time of the rains, they pour down upon the realm of Men. → O kosa rasfenu, sajnu gu rukojero.
+The water laden with blood covers their bodies and seeps in through their skin, and the taint takes hold of them. → Fen ka idfen zugono ucnebu, o sugecno nik ucravu, o xoex uc torno.
 
-He raises a finger of his right hand, and with one swift stroke of his dagger he draws forth a single drop of his godly blood. Into it he whispers of struggle and of pain, of hunger and of death. Then he lets the drop fall into the ocean, and quickly it spreads through the seas, the rivers and the lakes. And when the rains come, they pour down upon the realm of Men. The blood-tainted water washes over their bodies and seeps in through their skin, and the taint takes hold of them.
+4. After a little while, Men change. → Mec solfo, ruko raguc.
+Their minds grow heavy with sleep, their stomachs ache if they do not eat, and their throats grow dry if they do not drink. → Ucdanu sivunu ka lehi, ucmesu necnu co gewiguc fem, o uclocu vucnu co ceduc fem.
+In confusion and torment they beg the Gods, but no one answers. → Ga kivul a necop, tekiuc lorevu, tirel femhob tomuac.
+Then Men know that they are cursed. → Ke ruko fideuc cefpaxuc.
 
-Soon a change comes upon them. Their minds grow heavy with weariness, their bellies ache if they do not eat, and their throats parch if they do not drink. In confusion and torment they cry out to the Gods, but no answer comes. Then Men know that they are cursed. To quench their thirst, they drink from the rivers. To still their hunger, they sow the fields. To shield themselves from heat and cold, they raise houses. But still it is not enough. Their flesh withers with the years, and they pass from the world. Great sorrow falls upon them, and they sink into despair. Yet something within them bids them go on, for the essence of the Gods runs deep in their veins. And so they endure.
+5. To quench their thirst, they drink from the rivers. → Ipe git ucneha, ceduc nik azu.
+To sate their hunger, they till the fields. → Ipe rafetan uclene, dabuc jawatu.
+To shield themselves from heat and cold, they build houses. → Ipe ne latu nik turex a dolex, taluc enu.
+But still it is not enough. → Tirel vasno fem.
+Their bodies wither with the years, and they pass from the world. → Ucnebu sevanu ka cilu, o exouc nik atazu.
+Great sorrow falls upon them, and they sink into darkness. → Koraop rasno gu uc, o zesuc ga duz.
+Yet one thing bids them go on: they have the essence of the Gods in their veins. → Tirel tu oja nek uc pahtan: ukauc enex kin lorevu ga ucidfenjoku.
+And so they go on. → O ken, pahuc.
 
-Now the Gods look on in wonder. The struggles of Men become their theatre. They pity these small creatures and meddle in their affairs, giving and taking away. Here they make the crops bear richly; there they dry up a spring. They raise high mountains and fair plains that stir the minds of Men, yet they also loose cruel beasts to roam the earth and hunt the children of Men. Into the hearts of some they breathe love; into the ears of others they whisper jealousy.
+6. Now the Gods look on in wonder. → Lorevu hiuc hok ga gako.
+The struggles of Men become their delight. → Wosu kin ruko sunenu ucmeb.
+They pity these small creatures and meddle in their affairs, giving and taking away. → Sizeuc k rakexfu, o boruc ga ucoju, o iliuc, o atouc.
+Here the Gods make the crops grow richly; there they dry up a spring. → Ven, lorevu nek lucu lemu kencago, o nev, vucuc fenvixa.
+They raise high mountains and fair plains that wake the minds of Men, yet they loose cruel beasts that roam the earth and hunt the children of Men. → Kutuc samfelu a hebagusu gol kas danu kin ruko, tirel felekuc mokpugu gol gilop gu atazu a sac inu kin ruko.
+Into the hearts of some they breathe love; into the ears of others they whisper jealousy. → Ga zoru kin jo, lifuc gerex, o ga jasromu kin laza, menfouc jaca.
 
-To live, Men must hunt the beasts and till the land. And as their numbers swell, the land can no longer sustain them. Some leave with broken hearts to seek new plains far away. Others turn to strife and theft.
+7. To live, Men must hunt the beasts and till the fields. → Ipe id, ruko cenouc sac pugu a dab jawatu.
+And as their number swells, the fields can no longer sustain them. → O kosa lemuopam ti ucgen, jawatu iredonu femop uc gova.
+Some leave with tight throats to seek new plains beyond the mountains. → Jo exouc ka lelocu, ipe dite dalgusu resa felu.
+Others turn to violence and theft. → Laza exouc kan sera a faju.
 
 ### The Song of Stone
 
@@ -133,7 +155,7 @@ P.S. Should you ever need me, dispatch a telegraph to the Tiflis office. A man o
 A loose leaf found right on top of the box. Written on one side in a strange form of old slavic, which is translated below, and on the other in the mysterious script.
 ```
 
-The hammer speaks → Zek hac
+The hammer speaks → Zek runo
 His words sound → Re kin ac relinnu
 Here in the house of stone →  Ven ga eno ti nod
 Words of fire → Re ti vul
@@ -179,7 +201,7 @@ Damage rendered some letters illegible.
 ```
 
 In my house of stone → Ga eno ti nod kin tag
-I work with fire and steel → Dabtag ka vul gi melid
+I work with fire and steel → Dabtag ka vul a melid
 My hammer rings loud → Zek kin tag relinno kenvor
 Work, worker → Dab, dabrom
 Blow, bellows → Lif, lifrom

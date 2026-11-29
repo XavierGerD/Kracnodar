@@ -22,6 +22,7 @@ By Xavier Gervais-Dumont · translated from “Grammaire Kracnodar.docx”
 ## Introduction
 
 Kracnodar → Kracnodar
+Song of Stone →  Dar Kinnod
 
 - Kracnodar (/ˈkraʃnodar/) is a synthetic, sung language, invented for the Québécois band of the same name.
 - Words are built by agglutinating lexemes of two kinds: modules, which carry the meaning (like word roots), and affixes (prefixes or suffixes), which refine the form.
@@ -139,7 +140,8 @@ A shrine (a place of adoration), not shortened → Gerenbar
 
 - A marker is a word of its own, placed before its noun like a preposition (see 2.5): *ti nod*, *kin Dim*.
 - *Ken* on a bare module is the adverb affix instead, joined to it (see 2.1.1): *kendexu*, while jumping. Before a noun, it is a marker like the others: like jewels → *ken uzonodu*.
-- *Kan* also marks what something becomes, “into”: the pieces turn into little stars → *tufu levonu kan uzofu*; he rolls it into a sphere → *no dutac kan cali*. Without it, the noun after the verb would be its object: *berac sa tufu* is “she breaks seven pieces”.
+- With a verb of change or motion, *kan* also marks what something turns into, “into”: the result is reached like a destination. The pieces turn into little stars → *tufu levonu kan uzofu*; he rolls it into a sphere → *no dutac kan cali*. Without it, the noun after the verb would be its object: *berac sa tufu* is “she breaks seven pieces”.
+- *Sune*, to become, takes its noun directly, like *e*, to be, with no *kan*: the struggles of Men become their delight → *wosu kin ruko sunenu ucmeb*.
 - A marker also covers the nouns joined to its noun by *a*, which joins the noun right before it: the marker isn't repeated.
 
 The houses of stone and gold → Enu ti nod a lox
@@ -196,7 +198,7 @@ Small liberations → Felekfu
 - Possession is expressed with the pronoun in front of the noun, joined to it, wherever the noun stands in the sentence: *tugatari*, our apple; *tageti*, my mother.
 - So a pronoun joined to the front of a word is always a possessor, and a pronoun standing alone before a verb is always its object: *uclevoam*, their shaping; *uc levo*, to shape them.
 - For emphasis, the pronoun goes after the noun with *kin* instead, like “of mine”: *eti kin tag*, mother of mine. A possessor that isn't a pronoun always takes *kin*: *atari kin Dim*.
-- A body part that belongs to the subject takes no possessor, as in French “il ferme les yeux”: he closes his fingers → *leac nesu*; he puts it in his palm → *no vegoac ga fih*. A body part that belongs to someone else keeps it: in his palm, it reddens → *ga acfih vireno*. Only body parts drop it: he puts his ingots in the crucible → *vegoac achosu ga vembar*.
+- A body part that belongs to the subject takes no possessor, as in French “il ferme les yeux”: he closes his fingers → *leac tesu*; he puts it in his palm → *no vegoac ga fih*. A body part that belongs to someone else keeps it: in his palm, it reddens → *ga acfih vireno*. Only body parts drop it: he puts his ingots in the crucible → *vegoac achosu ga vembar*.
 
 We eat an apple → Gewigtug atari
 We eat our apple → Gewigtug tugatari
@@ -228,7 +230,7 @@ Kulena herself → Kulena acne
 - A reflexive verb takes *ne* (“self”) as its object, a word of its own placed like an object pronoun (see 2.2): I isolate myself → *ne ojisitag*; he puts himself → *ne vegoac*. *Ne* is the same for every person, since the subject ending already says who.
 - A reciprocal verb takes *tul* as its object, placed the same way: they anger one another → *tul nasovetanuc*; we love one another → *tul gerentug*, beside *ne gerentug*, we love ourselves. Before a verb, *tul* always means “one another”: as the subject, “one”, it ends the verb like any other subject.
 - The imperative is the same as the infinitive, with no pronoun: eat an apple → *gewig atari*.
-- A noun or an adjective takes *tan* to become a verb (see 2.1.1), but *tan* is only required in the infinitive and the imperative. A conjugated verb ends with its subject, and that ending alone makes it a verb, so *tan* can be dropped: he speaks → *ruac* (or *rutanac*); they speak → *ruc* (*ru* + *uc*, see 1.3); we war → *mortug*; he closes his fingers → *leac nesu* (or *letanac nesu*, see 2.2). The verb means what it would with *tan*: *ru*, word, gives “to speak”.
+- A noun or an adjective takes *tan* to become a verb (see 2.1.1), but *tan* is only required in the infinitive and the imperative. A conjugated verb ends with its subject, and that ending alone makes it a verb, so *tan* can be dropped: he speaks → *ruac* (or *rutanac*); they speak → *ruc* (*ru* + *uc*, see 1.3); we war → *mortug*; he closes his fingers → *leac tesu* (or *letanac tesu*, see 2.2). The verb means what it would with *tan*: *ru*, word, gives “to speak”.
 - The infinitive and the imperative have no subject ending, so they keep *tan*: to speak, speak → *rutan*; behold → *hitan*. So does a verb after *ipe*, which takes the infinitive (to hold → *ipe tortan*), and after *gol*.
 - On an adjective, *tan* means “to make” or “to become”: I cool it → *no doltantag*; they anger one another → *tul nasovetanuc*. With *tan* dropped, the ending alone can mean the same, and it can also mean “to be”: I am cold → *doltag*; they are rough → *jehouc*. An object shows that it means “to make”: I cool it → *no doltag*. Where “to become” must be told from “to be”, keep *tan*. *Pax* is only needed on a module that isn't an adjective: I am free → *felekpaxtag*.
 

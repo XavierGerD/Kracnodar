@@ -140,6 +140,9 @@
 		{"name": "Period", "symbol": ".", "strokes": [
 			{"type":"dot","at":[0.4375,0.75],"size":1.0},
 			{"type":"dot","at":[0.5625,0.75],"size":1.0}
+		]},
+		{"name": "Comma", "symbol": ",", "strokes": [
+			{"type":"dot","at":[0.5,0.75],"size":1.0}
 		]}
 	],
 	"numbers": [
