@@ -25,7 +25,7 @@ The Grammaire uses the same markup.
 
 ### 1. The Creation
 
-1.Hear now the words of Kulena, she who keeps the river of time aflow. She speaks the breath of the world onto the scrolls. → 1. Jas hok re kin Kulena. Katoac solazo. Ruac lifex ti atazu gu cizu.
+1. Hear now the words of Kulena, she who keeps the river of time aflow. She speaks the breath of the world onto the scrolls. → 1. Jas hok re kin Kulena. Katoac solazo. Ruac lifex ti atazu gu cizu.
 She writes of the Gods and of their quarrels, there in their house of stone and gold. → Falac la lorevu a ucmorfu, nev ga uceno ti nod a lox.
 She writes of the beginning, before the age of Man, before the age of the sun and the moon. → Falac la vixa, ezop rukohej, ezop hej ti iwa a umi.
 In those days the Gods are weary of one another, and swift to anger. → Kosa k hej, lorevu tul mogeuc, o tul nasovetanuc kenzewo.
@@ -120,6 +120,34 @@ Into the hearts of some they breathe love; into the ears of others they whisper 
 And as their number swells, the fields can no longer sustain them. → O kosa lemuopam ti ucgen, jawatu iredonu femop uc gova.
 Some leave with tight throats to seek new plains beyond the mountains. → Jo exouc ka lelocu, ipe dite dalgusu resa felu.
 Others turn to violence and theft. → Laza exouc kan sera a faju.
+
+### 3. The Songs of Kemac
+
+1. At long last the Gods end their quarrels, and war no more in their house of stone and gold. → 1. Mec solop, lorevu rocuc ucmorfu, o moruc femop ga uceno ti nod a lox.
+Their hearts are turned to mirth, and they trade jests with one another.
+For the design of Kulena has come to pass, wrought by the mighty hand of Javi.
+They laugh at the cruelty of their meddling, and as they behold their deeds, they deem themselves mighty beyond all measure.
+
+2. But Kemac, the love-host, is drowned in pity for the small creatures.
+Isolated in her chambers, she is filled with grief no words can hold at their helplessness, and she weeps for their suffering.
+There, she sings to them songs of sorrow and of hope.
+Softly she plucks her harp, and its sound echoes through the halls of the Gods.
+And the other Gods scarcely heed her song, so bound are they in their own schemes.
+
+3. Day and night she dwells hidden in her chambers, and there she makes her songs.
+In them she tells of the struggles of Men, and of their deeds.
+When many seasons have passed, she has wrought the fairest of all her songs, and she longs to give them as a gift.
+So she comes forth again, to her brothers and sisters who meddle still, and to the realm of Men.
+Harp in hand, she plays and sings, and her words rise about her and fill the halls of the Gods.
+
+4. And the songs of Kemac, the love-host, pour down from the heavens, and Men hear them.
+They take the words into themselves and let them flow through them, and entranced, they dance a dance of sorrow.
+At last they wake from the trance, and their minds are changed.
+The song has taken root within them, and left its mark upon them.
+Now when they look upon one another, and upon all things about them, they speak their names, and with words they tell of their deeds.
+Wherever the songs wander, they mingle with the trees, and with the rivers, and with the mountains.
+And so the words of Kemac ripple and bend and change, and so too do those who hear them.
+Thus Men are blessed with language.
 
 ### The Song of Stone
 
